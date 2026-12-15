@@ -13,4 +13,4 @@ I like small tools that fix one annoying thing at a time. Right now I'm looking 
 
 ## Featured project
 
-**[Floating Button](https://github.com/Jasser7/zur-floating-button)** — an Android button that floats over every app: the next prayer with its countdown, a daily salawat counter, and whether tomorrow is a fasting day. Plain Java, no libraries, MIT licensed.
+**[Floating Button](https://github.com/Jasser7/floating-button)** — an Android button that floats over every app: the next prayer with its countdown, a daily salawat counter, and whether tomorrow is a fasting day. Plain Java, no libraries, MIT licensed.
