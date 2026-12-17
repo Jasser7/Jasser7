@@ -333,21 +333,37 @@ def languages_svg(ranked, grand_total):
 
 
 def main():
-    days = contributions()
-    write("heatmap.svg", heatmap_svg(days))
+    # Each card is independent: a transient GitHub API failure (for example a
+    # rate limit) must not fail the whole workflow or lose the other cards.
+    # On failure the previously committed card is kept as-is.
+    failures = 0
+
+    try:
+        days = contributions()
+        write("heatmap.svg", heatmap_svg(days))
+        print("total contributions in window: %d" % sum(d["count"] for d in days))
+    except Exception as exc:  # noqa: BLE001
+        failures += 1
+        print("heatmap unavailable, keeping existing card: %s" % exc, file=sys.stderr)
 
     try:
         rows = recent_commits()
+        write("activity.svg", activity_svg(rows))
     except Exception as exc:  # noqa: BLE001
-        print("commits unavailable: %s" % exc, file=sys.stderr)
-        rows = []
-    write("activity.svg", activity_svg(rows))
+        failures += 1
+        print("activity unavailable, keeping existing card: %s" % exc, file=sys.stderr)
 
-    ranked, grand_total = languages()
-    if not ranked:
-        raise SystemExit("no language data")
-    write("languages.svg", languages_svg(ranked, grand_total))
-    print("total contributions in window: %d" % sum(d["count"] for d in days))
+    try:
+        ranked, grand_total = languages()
+        if not ranked:
+            raise ValueError("no language data")
+        write("languages.svg", languages_svg(ranked, grand_total))
+    except Exception as exc:  # noqa: BLE001
+        failures += 1
+        print("languages unavailable, keeping existing card: %s" % exc, file=sys.stderr)
+
+    if failures == 3:
+        raise SystemExit("all profile cards failed to generate")
 
 
 if __name__ == "__main__":
