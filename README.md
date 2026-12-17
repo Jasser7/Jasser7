@@ -10,6 +10,8 @@ I build small tools that fix one annoying thing at a time, mostly in Arabic. Rig
 
 <img src="https://img.shields.io/badge/open%20to-IT%20support-FF2D2D?labelColor=1a1a1a&style=for-the-badge" alt="open to IT support" />
 
+<a href="mailto:jaserramdan18@gmail.com">jaserramdan18@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jasserramadan-64992920a">LinkedIn</a> &nbsp;·&nbsp; Egypt, open to relocation
+
 </div>
 
 ---
@@ -38,6 +40,12 @@ Arabic spaced-repetition flashcards app in Flutter, with a ready deck of Flutter
 </td>
 </tr>
 </table>
+
+## Learning now
+
+- **IT support fundamentals**: SQL, ITIL 4 (incident, request, problem, change), ticketing, and Active Directory basics.
+- **English**: daily speaking practice, working toward C1.
+- **Flutter**: every project below is a small app I actually use; building one is how I learn.
 
 ## Projects
 
