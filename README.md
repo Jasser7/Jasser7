@@ -110,10 +110,15 @@ Also on the account: [unit-converter](https://github.com/Jasser7/unit-converter)
 
 <div align="center">
 
-<img height="170" src="https://streak-stats.demolab.com?user=Jasser7&background=0D0D0D&border=0D0D0D&stroke=FF2D2D&ring=FF2D2D&fire=FF2D2D&currStreakNum=E6E6E6&sideNums=E6E6E6&currStreakLabel=FF2D2D&sideLabels=E6E6E6&dates=8A8A8A&hide_border=true" alt="contribution streak" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jasser7&layout=compact&langs_count=8&bg_color=0D0D0D&title_color=FF2D2D&text_color=E6E6E6&hide_border=true" alt="top languages" />
+<img src="assets/heatmap.svg" width="100%" alt="contributions in the last year" />
+
+<img src="assets/languages.svg" width="100%" alt="languages by bytes across public repos" />
+
+<img src="assets/activity.svg" width="100%" alt="recent activity: latest commits" />
 
 </div>
+
+<sub>These three cards are rebuilt every day by a GitHub Action in this repository, from the account's own contribution calendar, recent commits and repository languages.</sub>
 
 ## Tools
 
