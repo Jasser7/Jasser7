@@ -4,30 +4,30 @@
 <text x="1076" y="38" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8a8a8a">latest commits, from the repos</text>
 <text x="24" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 17</text>
 <circle cx="106" cy="70" r="4" fill="#ff2d2d"/>
-<text x="126" y="74" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">مذاكرة: Arabic spaced-repetition flashcards (Flutter web build + source)</text>
-<text x="1076" y="74" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">mudakara</text>
-<text x="24" y="108" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 16</text>
+<text x="126" y="74" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Add GitHub Actions workflow for web deployment</text>
+<text x="1076" y="74" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">aqary-real-estate-crm</text>
+<text x="24" y="108" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 17</text>
 <circle cx="106" cy="104" r="4" fill="#ff2d2d"/>
-<text x="126" y="108" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">screenshots: صور المصدر الجديد والترشيح والإحصائيات</text>
-<text x="1076" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">job-tracker</text>
-<text x="24" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 16</text>
+<text x="126" y="108" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Add web platform, live demo link and updates</text>
+<text x="1076" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">aqary-real-estate-crm</text>
+<text x="24" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 17</text>
 <circle cx="106" cy="138" r="4" fill="#ff2d2d"/>
-<text x="126" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">test: تغطية المصدر المفتوح والترشيح</text>
-<text x="1076" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">job-tracker</text>
-<text x="24" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 15</text>
+<text x="126" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Initial commit: Arabity car expenses Flutter app</text>
+<text x="1076" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">arabity-car</text>
+<text x="24" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 17</text>
 <circle cx="106" cy="172" r="4" fill="#ff2d2d"/>
-<text x="126" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">إضافة .nojekyll لتشغيل GitHub Pages</text>
-<text x="1076" y="176" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">mirath-guide</text>
-<text x="24" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 15</text>
+<text x="126" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">مذاكرة: Arabic spaced-repetition flashcards (Flutter web build + source)</text>
+<text x="1076" y="176" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">mudakara</text>
+<text x="24" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 16</text>
 <circle cx="106" cy="206" r="4" fill="#ff2d2d"/>
-<text x="126" y="210" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">نشر موقع مِراث دنيا — دليل علم الفرائض (١٣ بابًا و٦٢ مسألة محلولة)</text>
-<text x="1076" y="210" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">mirath-guide</text>
-<text x="24" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 15</text>
+<text x="126" y="210" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">screenshots: صور المصدر الجديد والترشيح والإحصائيات</text>
+<text x="1076" y="210" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">job-tracker</text>
+<text x="24" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 16</text>
 <circle cx="106" cy="240" r="4" fill="#ff2d2d"/>
-<text x="126" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Rename the debug hooks and fix the test count in the README</text>
-<text x="1076" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">color-picker</text>
+<text x="126" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">test: تغطية المصدر المفتوح والترشيح</text>
+<text x="1076" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">job-tracker</text>
 <text x="24" y="278" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 15</text>
 <circle cx="106" cy="274" r="4" fill="#ff2d2d"/>
-<text x="126" y="278" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Initial commit: Color Picker Chrome extension</text>
-<text x="1076" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">color-picker</text>
+<text x="126" y="278" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">إضافة .nojekyll لتشغيل GitHub Pages</text>
+<text x="1076" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">mirath-guide</text>
 </svg>
