@@ -16,7 +16,46 @@ I build Arabic-first Flutter apps that fix one annoying thing at a time. Right n
 
 ---
 
-## What I'm working on now
+## Featured projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### <a href="https://github.com/Jasser7/arabity-car">عربيتي · Arabity</a>
+
+مصاريف العربية والبنزين والصيانة والمستندات، مع ميزانية شهرية وتنبيهات قبل ما أي حاجة تنتهي.
+
+`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/arabity-car/)
+
+</td>
+<td width="33%" valign="top">
+
+#### <a href="https://github.com/Jasser7/aqary-real-estate-crm">عقاري · Aqary</a>
+
+إدارة عملاء وعقارات ومتابعات وصفقات للوسطاء العقاريين، بسعر متر محسوب وعمولات واضحة.
+
+`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/aqary-real-estate-crm/)
+
+</td>
+<td width="33%" valign="top">
+
+#### <a href="https://github.com/Jasser7/aklty-meal-planner">أكلتي · Aklty</a>
+
+تخطيط وجبات ووصفات مصرية وقائمة تسوق بتتولد لوحدها من خطة الأسبوع.
+
+`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/aklty-meal-planner/)
+
+</td>
+</tr>
+</table>
+
+## Learning now
+
+- **English**: daily speaking practice, working toward C1.
+- **Flutter**: building bigger, complete apps — state management, local storage, and clean Arabic RTL interfaces. One new project every week.
+
+## Projects
 
 <table>
 <tr>
@@ -39,16 +78,6 @@ Arabic spaced-repetition flashcards app in Flutter, with a ready deck of Flutter
 
 </td>
 </tr>
-</table>
-
-## Learning now
-
-- **English**: daily speaking practice, working toward C1.
-- **Flutter**: building bigger, complete apps — state management, local storage, and clean Arabic RTL interfaces. One new project every week.
-
-## Projects
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
