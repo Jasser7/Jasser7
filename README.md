@@ -8,7 +8,6 @@
 
 I build small tools that fix one annoying thing at a time, mostly in Arabic. Right now I'm looking for an IT support role.
 
-<a href="https://github.com/Jasser7?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FJasser7&query=%24.public_repos&label=public%20repos&color=FF2D2D&labelColor=1a1a1a&style=for-the-badge" alt="public repositories" /></a>
 <img src="https://img.shields.io/badge/open%20to-IT%20support-FF2D2D?labelColor=1a1a1a&style=for-the-badge" alt="open to IT support" />
 
 </div>
