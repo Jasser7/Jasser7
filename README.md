@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg" width="100%" alt="Jasser Ramadan — Flutter developer" />
+  <img src="banner-flutter.svg" width="100%" alt="Jasser Ramadan — Flutter developer" />
 </div>
 
 <div align="center">
