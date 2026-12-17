@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Jasser Ramadan">
+<defs>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="panel" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="3.5" fill="#380a0a"/></pattern>
+<circle id="d" r="8.8" fill="#ff2b2b"/>
+</defs>
+<rect width="1200" height="330" fill="#070707"/>
+<rect x="125" y="14" width="950" height="222" rx="14" fill="#0b0505" stroke="#2a0b0b"/>
+<rect x="125" y="14" width="950" height="222" rx="14" fill="url(#panel)"/>
+<g filter="url(#glow)">
+<use href="#d" x="201.2" y="38.2"/>
+<use href="#d" x="227.2" y="38.2"/>
+<use href="#d" x="253.2" y="38.2"/>
+<use href="#d" x="227.2" y="64.2"/>
+<use href="#d" x="227.2" y="90.2"/>
+<use href="#d" x="227.2" y="116.2"/>
+<use href="#d" x="227.2" y="142.2"/>
+<use href="#d" x="149.2" y="168.2"/>
+<use href="#d" x="227.2" y="168.2"/>
+<use href="#d" x="175.2" y="194.2"/>
+<use href="#d" x="201.2" y="194.2"/>
+<use href="#d" x="331.2" y="38.2"/>
+<use href="#d" x="357.2" y="38.2"/>
+<use href="#d" x="383.2" y="38.2"/>
+<use href="#d" x="305.2" y="64.2"/>
+<use href="#d" x="409.2" y="64.2"/>
+<use href="#d" x="305.2" y="90.2"/>
+<use href="#d" x="409.2" y="90.2"/>
+<use href="#d" x="305.2" y="116.2"/>
+<use href="#d" x="331.2" y="116.2"/>
+<use href="#d" x="357.2" y="116.2"/>
+<use href="#d" x="383.2" y="116.2"/>
+<use href="#d" x="409.2" y="116.2"/>
+<use href="#d" x="305.2" y="142.2"/>
+<use href="#d" x="409.2" y="142.2"/>
+<use href="#d" x="305.2" y="168.2"/>
+<use href="#d" x="409.2" y="168.2"/>
+<use href="#d" x="305.2" y="194.2"/>
+<use href="#d" x="409.2" y="194.2"/>
+<use href="#d" x="487.2" y="38.2"/>
+<use href="#d" x="513.2" y="38.2"/>
+<use href="#d" x="539.2" y="38.2"/>
+<use href="#d" x="565.2" y="38.2"/>
+<use href="#d" x="461.2" y="64.2"/>
+<use href="#d" x="461.2" y="90.2"/>
+<use href="#d" x="487.2" y="116.2"/>
+<use href="#d" x="513.2" y="116.2"/>
+<use href="#d" x="539.2" y="116.2"/>
+<use href="#d" x="565.2" y="142.2"/>
+<use href="#d" x="565.2" y="168.2"/>
+<use href="#d" x="461.2" y="194.2"/>
+<use href="#d" x="487.2" y="194.2"/>
+<use href="#d" x="513.2" y="194.2"/>
+<use href="#d" x="539.2" y="194.2"/>
+<use href="#d" x="643.2" y="38.2"/>
+<use href="#d" x="669.2" y="38.2"/>
+<use href="#d" x="695.2" y="38.2"/>
+<use href="#d" x="721.2" y="38.2"/>
+<use href="#d" x="617.2" y="64.2"/>
+<use href="#d" x="617.2" y="90.2"/>
+<use href="#d" x="643.2" y="116.2"/>
+<use href="#d" x="669.2" y="116.2"/>
+<use href="#d" x="695.2" y="116.2"/>
+<use href="#d" x="721.2" y="142.2"/>
+<use href="#d" x="721.2" y="168.2"/>
+<use href="#d" x="617.2" y="194.2"/>
+<use href="#d" x="643.2" y="194.2"/>
+<use href="#d" x="669.2" y="194.2"/>
+<use href="#d" x="695.2" y="194.2"/>
+<use href="#d" x="773.2" y="38.2"/>
+<use href="#d" x="799.2" y="38.2"/>
+<use href="#d" x="825.2" y="38.2"/>
+<use href="#d" x="851.2" y="38.2"/>
+<use href="#d" x="877.2" y="38.2"/>
+<use href="#d" x="773.2" y="64.2"/>
+<use href="#d" x="773.2" y="90.2"/>
+<use href="#d" x="773.2" y="116.2"/>
+<use href="#d" x="799.2" y="116.2"/>
+<use href="#d" x="825.2" y="116.2"/>
+<use href="#d" x="851.2" y="116.2"/>
+<use href="#d" x="773.2" y="142.2"/>
+<use href="#d" x="773.2" y="168.2"/>
+<use href="#d" x="773.2" y="194.2"/>
+<use href="#d" x="799.2" y="194.2"/>
+<use href="#d" x="825.2" y="194.2"/>
+<use href="#d" x="851.2" y="194.2"/>
+<use href="#d" x="877.2" y="194.2"/>
+<use href="#d" x="929.2" y="38.2"/>
+<use href="#d" x="955.2" y="38.2"/>
+<use href="#d" x="981.2" y="38.2"/>
+<use href="#d" x="1007.2" y="38.2"/>
+<use href="#d" x="929.2" y="64.2"/>
+<use href="#d" x="1033.2" y="64.2"/>
+<use href="#d" x="929.2" y="90.2"/>
+<use href="#d" x="1033.2" y="90.2"/>
+<use href="#d" x="929.2" y="116.2"/>
+<use href="#d" x="955.2" y="116.2"/>
+<use href="#d" x="981.2" y="116.2"/>
+<use href="#d" x="1007.2" y="116.2"/>
+<use href="#d" x="929.2" y="142.2"/>
+<use href="#d" x="981.2" y="142.2"/>
+<use href="#d" x="929.2" y="168.2"/>
+<use href="#d" x="1007.2" y="168.2"/>
+<use href="#d" x="929.2" y="194.2"/>
+<use href="#d" x="1033.2" y="194.2"/>
+</g>
+<text x="600" y="270" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="21" letter-spacing="2" fill="#b9b9b9">IT support &#183; Flutter &amp; Java &#183; Egypt</text>
+</svg>
