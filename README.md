@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="banner.svg" width="100%" alt="Jasser Ramadan — IT support, Flutter and Java" />
+  <img src="banner.svg" width="100%" alt="Jasser Ramadan — Flutter developer" />
 </div>
 
 <div align="center">
 
-**IT support · Flutter &amp; Java · Egypt**
+**Flutter Developer · Dart &amp; Java · Egypt**
 
-I build small tools that fix one annoying thing at a time, mostly in Arabic. Right now I'm looking for an IT support role.
+I build Arabic-first Flutter apps that fix one annoying thing at a time. Right now I'm focused on Flutter, shipping one bigger project every week.
 
-<img src="https://img.shields.io/badge/open%20to-IT%20support-FF2D2D?labelColor=1a1a1a&style=for-the-badge" alt="open to IT support" />
+<img src="https://img.shields.io/badge/open%20to-Flutter%20roles-02569B?labelColor=1a1a1a&style=for-the-badge" alt="open to Flutter roles" />
 
 <a href="mailto:jaserramdan18@gmail.com">jaserramdan18@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jasserramadan-64992920a">LinkedIn</a> &nbsp;·&nbsp; Egypt, open to relocation
 
@@ -43,9 +43,8 @@ Arabic spaced-repetition flashcards app in Flutter, with a ready deck of Flutter
 
 ## Learning now
 
-- **IT support fundamentals**: SQL, ITIL 4 (incident, request, problem, change), ticketing, and Active Directory basics.
 - **English**: daily speaking practice, working toward C1.
-- **Flutter**: every project below is a small app I actually use; building one is how I learn.
+- **Flutter**: building bigger, complete apps — state management, local storage, and clean Arabic RTL interfaces. One new project every week.
 
 ## Projects
 
