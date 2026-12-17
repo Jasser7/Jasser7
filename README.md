@@ -8,7 +8,7 @@
 
 I build Arabic-first Flutter apps that fix one annoying thing at a time. Right now I'm focused on Flutter, shipping one bigger project every week.
 
-<img src="https://img.shields.io/badge/open%20to-Flutter%20roles-02569B?labelColor=1a1a1a&style=for-the-badge" alt="open to Flutter roles" />
+<img src="https://img.shields.io/badge/open%20to-Flutter%20roles-FF2D2D?labelColor=1a1a1a&style=for-the-badge" alt="open to Flutter roles" />
 
 <a href="mailto:jaserramdan18@gmail.com">jaserramdan18@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jasserramadan-64992920a">LinkedIn</a> &nbsp;·&nbsp; Egypt, open to relocation
 
