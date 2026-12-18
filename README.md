@@ -22,11 +22,11 @@ I build Arabic-first Flutter apps that fix one annoying thing at a time. Right n
 <tr>
 <td width="33%" valign="top">
 
-#### <a href="https://github.com/Jasser7/arabity-car">عربيتي · Arabity</a>
+#### <a href="https://github.com/Jasser7/arabity-demo">عربيتي · Arabity</a>
 
 مصاريف العربية والبنزين والصيانة والمستندات، مع ميزانية شهرية وتنبيهات قبل ما أي حاجة تنتهي.
 
-`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/arabity-car/)
+`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/arabity-demo/)
 
 </td>
 <td width="33%" valign="top">
