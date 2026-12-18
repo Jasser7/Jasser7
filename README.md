@@ -138,6 +138,26 @@ A small offline to-do list for Android. No account, no sync, no network.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### <a href="https://github.com/Jasser7/masareefi">masareefi</a> · إدارة المصروفات
+
+Arabic RTL personal expense and monthly budget tracker in Flutter: income/expense entries, monthly budget progress, coloured categories, and savings goals, stored on the device.
+
+`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/masareefi/)
+
+</td>
+<td width="50%" valign="top">
+
+#### <a href="https://github.com/Jasser7/arabity-demo">arabity-demo</a> · عربيتي
+
+Live web demo of Arabity, the Arabic RTL car-expenses app. The source code is private; this repository is the public demo.
+
+`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/arabity-demo/)
+
+</td>
+</tr>
 </table>
 
 Also on the account: [unit-converter](https://github.com/Jasser7/unit-converter) (Flutter) and the ALX Software Engineering exercises — [C](https://github.com/Jasser7/alx-low_level_programming) and [Shell](https://github.com/Jasser7/alx-system_engineering-devops).
