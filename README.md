@@ -150,11 +150,11 @@ Arabic RTL personal expense and monthly budget tracker in Flutter: income/expens
 </td>
 <td width="50%" valign="top">
 
-#### <a href="https://github.com/Jasser7/arabity-demo">arabity-demo</a> · عربيتي
+#### <a href="https://github.com/Jasser7/wardi">wardi</a> · وردي
 
-Live web demo of Arabity, the Arabic RTL car-expenses app. The source code is private; this repository is the public demo.
+Arabic RTL daily worship tracker in Flutter: the five prayers, qada debt that counts itself, a salawat counter with a daily target, and a Quran khatma plan that catches up when you fall behind. Everything stays on the device.
 
-`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/arabity-demo/)
+`Dart` · `Flutter` · [Live demo](https://jasser7.github.io/wardi/)
 
 </td>
 </tr>
