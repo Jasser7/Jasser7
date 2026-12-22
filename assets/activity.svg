@@ -2,32 +2,32 @@
 <rect x="0.5" y="0.5" width="1099" height="329" rx="12" fill="#0b0b0b" stroke="#2a0b0b"/>
 <text x="24" y="38" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#ff2d2d" letter-spacing="0.6">RECENT ACTIVITY</text>
 <text x="1076" y="38" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8a8a8a">latest commits, from the repos</text>
-<text x="24" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 21</text>
+<text x="24" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 22</text>
 <circle cx="106" cy="70" r="4" fill="#ff2d2d"/>
-<text x="126" y="74" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">portfolio/en: Arabity card #24, counters to 24, account-is-optional wor...</text>
-<text x="1076" y="74" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">portfolio</text>
-<text x="24" y="108" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 21</text>
+<text x="126" y="74" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Update flutter_bootstrap.js version in index.html</text>
+<text x="1076" y="74" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">arabity-demo</text>
+<text x="24" y="108" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 22</text>
 <circle cx="106" cy="104" r="4" fill="#ff2d2d"/>
-<text x="126" y="108" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">assets/shots: Arabity screenshots (phone and desktop) for card 24</text>
-<text x="1076" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">portfolio</text>
+<text x="126" y="108" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Delete canvaskit/chromium/canvaskit.js</text>
+<text x="1076" y="108" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">arabity-demo</text>
 <text x="24" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 21</text>
 <circle cx="106" cy="138" r="4" fill="#ff2d2d"/>
-<text x="126" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">lib/main.dart: Arabic app title is دنتاسكان, not the BoneScan name</text>
-<text x="1076" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">dentascan-ai</text>
+<text x="126" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Delete web/og-aqary (2).jpg</text>
+<text x="1076" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">aqary-real-estate-crm</text>
 <text x="24" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 21</text>
 <circle cx="106" cy="172" r="4" fill="#ff2d2d"/>
-<text x="126" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Wardi 1.3.5: remove the mis-named icon font copy</text>
-<text x="1076" y="176" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">wardi</text>
+<text x="126" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">og: designed card with device and one line</text>
+<text x="1076" y="176" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">aqary-real-estate-crm</text>
 <text x="24" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 21</text>
 <circle cx="106" cy="206" r="4" fill="#ff2d2d"/>
-<text x="126" y="210" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Wardi 1.3.5: icon font with the padlock glyph</text>
+<text x="126" y="210" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Delete source/web/og-wardi (2).jpg</text>
 <text x="1076" y="210" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">wardi</text>
 <text x="24" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 21</text>
 <circle cx="106" cy="240" r="4" fill="#ff2d2d"/>
-<text x="126" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Roshtha: Open Graph and Twitter card tags with a 1200x630 share image</text>
-<text x="1076" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">roshtha-ai</text>
+<text x="126" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Delete web/og-bonescan (5).jpg</text>
+<text x="1076" y="244" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">bonescan-ai</text>
 <text x="24" y="278" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">Dec 21</text>
 <circle cx="106" cy="274" r="4" fill="#ff2d2d"/>
-<text x="126" y="278" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Roshtha: Jasser profile link to the portfolio, copy button confirms in...</text>
-<text x="1076" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">roshtha-ai</text>
+<text x="126" y="278" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#e6e6e6">Delete web/og-bonescan (2).jpg</text>
+<text x="1076" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8a8a8a">bonescan-ai</text>
 </svg>
