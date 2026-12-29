@@ -10,7 +10,7 @@ I build Arabic-first Flutter apps that fix one annoying thing at a time. Right n
 
 <img src="https://img.shields.io/badge/open%20to-Flutter%20roles-FF2D2D?labelColor=1a1a1a&style=for-the-badge" alt="open to Flutter roles" />
 
-<a href="mailto:jaserramdan18@gmail.com">jaserramdan18@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jasserramadan-64992920a">LinkedIn</a> &nbsp;·&nbsp; Egypt, open to relocation
+<a href="mailto:jaserramdan18@gmail.com">jaserramdan18@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jasserramadan-64992920a">LinkedIn</a> &nbsp;·&nbsp; <a href="https://jasser7.github.io/portfolio/">Portfolio · معرض أعمالي</a> &nbsp;·&nbsp; Egypt, open to relocation
 
 </div>
 
